@@ -25,3 +25,25 @@ Zu den wichtigsten Stakeholdern gehört OpenAI als Entwickler und Betreiber der 
 Ein weiterer Stakeholder ist Hugging Face als Betreiber der Plattform, auf welche der KI-Agent zugegriffen hat. Dazu gehören auch die Mitarbeiter welche den Angriff im Nachhinein untersucht haben und die Systeme wiederhergestellt haben.
 
 Zudem gehören auch Nutzer und Kunden von Hugging Face zu den Stakeholdern, da ihre Daten und auch die Verfügbarkeit der angebotenen Dienste von Hugging Face bei dem Vorfall gefährdet wurden. Es wurden Zugangsdaten sowie Kundendaten abgerufen.
+
+### d) 
+
+Meiner Meinung nach sollte die Hauptverantwortung bei OpenAI liegen, da diese als Entwickler und Betreiber für ihre KI-Systeme verantwortlich sind. Nur weil der Angriff auf Hugging Face durch das autonome Handeln der KI-Agenten stattgefunden hat und nicht ausdrücklich von einem Menschen angeordert wurde, ist OpenAI trotzdem dafür verantwortlich, geeignete Sicherheitsmaßnahmen zu treffen und zu implementieren, damit solche Handlungsmöglichkeiten der KI erst gar nicht auftreten und die KI-Systeme somit ausreichend begrenzt sind in ihren Handlungsmöglichkeiten. 
+
+Auch Hugging Face trägt Verantwortung aber vielmehr für ihre eigenen Systeme. Sie sollten sicherstellen, dass ihre Systeme geeignet gegen unberechtigte Zugriffe dieser Art geschützt sind und im Falle eines Vorfalls entsprechend reagieren und möglicherweise betroffene Daten identifizieren, die betroffenen Personen / Kunden informieren und die Sicherheitslücke beheben.
+
+Im Schadensfall sollte daher vor allem OpenAI untersuchen sowie offenlege, wie es überhaupt zu so einem Vorfall kommen konnte, welche möglichen Sicherheitsmaßnahmen nicht umgesetzt waren oder ausgefallen sind und welche Konsequenzen sie daraus für die Zukunft ziehen bzw. welche Gegenmaßnahmen eingeleitet werden, damit solch ein Vorfall nicht nochmal auftritt. 
+
+Grundsätzlich bin ich der Meinung, dass die Autonomie von KI-Systemen niemals dazu führen darf, dass sich die Unternehmen ihrer Verantwortung entziehen können. Die Verantwortung für die Entwicklung und die Verwendung solcher KI-Systeme muss immer bei den beteiligten Menschen sowie dem Unternehmen liegen.
+
+### e)
+
+Ich denke, dass zukünftig autonome KI-Systeme durch Co-Regulierung kontrolliert werden sollten.
+
+Eine reine Selbstregulierung halte ich für falsch. Grundsätzlich denke ich, dass Unternehmen die Expertise haben, ihre Systeme selbst zu regulieren und somit deutlich besser und schneller an neue Entwicklungen anpassen können. Trotzdem verfolgen Unternehmen aber auch ihre wirtschaftlichen Interessen. Dadurch besteht die Gefahr, das Sicherheitsanforderungen für KI-Systeme zugunsten der wirtschaftlichen Entwicklung festgelegt werden und somit relevante Vorkehrungen vernachlässigen. Sicherheitsvorfälle wie zwischen Hugging Face und OpenAI kann grundsätzlich jedes Unternehmen treffen, weshalb die Sicherheit der KI-Systeme nicht ausschließlich in den Händen ihrer Entwickler liegen sollte.
+
+Eine ausschließlich gesetzliche Regulierung hat demgegenüber einige Vorteile. Über staatliche Stellen können somit verbindliche Mindestanforderungen definiert werden und bei Verstößen entsprechende Konsequenzen gezogen werden. Außerdem könnten über staatliche Stellen die Verantwortlichkeiten sowie die Haftbarkeit bei Sicherheitsvorfällen geregelt werden. Trotzdem gehen auch hier Probleme einher, denn KI-Systeme entwickeln sich schnell weiter und gesetzliche Regelungen können möglicherweise mit dieser schnellen Entwicklung nicht mithalten. Zudem könnten zu starre Vorlaben und Gesetzte auch die Innovationsgeschwindigkeit einschränken und damit den internationalen Wettbewerb beeinflussen gegenüber nicht so stark regulierten Ländern.
+
+Deshalb denke ich das eine Kombination beider Ansätze, also die Co-Regulierung, sinnvoll ist. Der Staat sollte einen gesetzlichen Rahmen bilden und grundlegende Sicherheitsanforderungen an KI-Systeme festlegen, beispielsweise in Bezug auf die Überwachung,das Monitoring oder auch die Zugriffsrechte von autonomen KI-Agenten. Die konkreten Sicherheitsstandards sollten dann durch die Beteiligung der einzelnen Unternehmen entwickelt werden und entsprechend auf ihre Systeme angepasst werden. Der Vorteil besteht vor allem darin, dass Unternehmen ihre technische Expertise einbringen kann. Zudem benötigt es durch die extrem schnelle Entwicklung von KI-Systemen auch genauso schnelle Anpassungen der Standards und Sicherheitsvorgaben. Diese können durch die Unternehmen deutlich besser umgesetzt und definiert werden in so kurzer Zeit, da gesetzliche Regelungen und Verfahren in der Regel mehrere Monate wenn nicht sogar Jahre brauchen. 
+
+Mit einer Co-Regulierung kann meiner Ansicht nach ein sinnvoller Kompromiss zwischen Innovationsfreiheit und Sicherheit gewährleistet werden. Die Weiterentwicklung von leistungsfähigen KI-Systemen würde weiterhin ermöglicht sein und gleichzeitig wird aber auch sichergestellt, dass deren Risiken nicht ausschließlich in der Verantwortung der Unternehmen liegt sondern durch staatliche Stellen geregelt und kontrolliert werden.
